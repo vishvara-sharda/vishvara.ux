@@ -112,18 +112,23 @@
           }
 
           50% {
-            border-right-color: #0A3E5E
+            border-right-color: #000000
           }
         }
 
         .typewriter-cursor {
           display: inline-block;
-          border-right: 5px solid #0A3E5E;
+          border-right: 5px solid #000000;
           margin-left: -8px;
           vertical-align: text-top;
           height: 0.78em;
           margin-top: 0.2em;
           animation: blink-caret 0.65s step-end infinite;
+        }
+
+        /* ── Global text override → black ── */
+        h1, h2, h3, p, li, span, label {
+          color: #000000 !important;
         }
       </style>
     </helmet>
@@ -153,7 +158,7 @@
 
       <!-- Sun · behind cloud 2 -->
       <div
-        style="position:absolute;top:-10px;right:80px;width:130px;height:130px;pointer-events:none;animation:sunPeek 13s ease-in-out infinite;">
+        style="position:absolute;top:-10px;right:80px;width:130px;height:130px;pointer-events:none;animation:sunPeek 13s ease-in-out infinite;z-index:3;">
         <svg viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <filter id="sunGlow" x="-40%" y="-40%" width="180%" height="180%">
@@ -1006,6 +1011,89 @@ class Component extends DCLogic {
         setTimeout(tick, 300);
       });
     })();
+  </script>
+
+  <script>
+  /* ── 3D Cloud Upgrade ──────────────────────────────────────
+     Applies radial-gradient (light-blue top → white bottom)
+     to every cloud SVG across the page for a volumetric look.
+  ────────────────────────────────────────────────────────── */
+  (function () {
+
+    /* Build the gradient + shadow defs block for any cloud */
+    function buildDefs(u, colors) {
+      return (
+        '<defs>' +
+          '<filter id="shd_' + u + '" x="-30%" y="-30%" width="160%" height="160%">' +
+            '<feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="rgba(8,55,115,0.22)"/>' +
+          '</filter>' +
+          '<radialGradient id="gb_' + u + '" cx="50%" cy="0%" r="100%" gradientUnits="objectBoundingBox">' +
+            '<stop offset="0%"   stop-color="' + colors[0] + '"/>' +
+            '<stop offset="60%"  stop-color="' + colors[1] + '"/>' +
+            '<stop offset="100%" stop-color="#FFFFFF"/>' +
+          '</radialGradient>' +
+          '<radialGradient id="g1_' + u + '" cx="40%" cy="28%" r="62%" gradientUnits="objectBoundingBox">' +
+            '<stop offset="0%"   stop-color="' + colors[2] + '"/>' +
+            '<stop offset="55%"  stop-color="' + colors[3] + '"/>' +
+            '<stop offset="100%" stop-color="#FFFFFF"/>' +
+          '</radialGradient>' +
+          '<radialGradient id="g2_' + u + '" cx="48%" cy="22%" r="60%" gradientUnits="objectBoundingBox">' +
+            '<stop offset="0%"   stop-color="' + colors[4] + '"/>' +
+            '<stop offset="50%"  stop-color="' + colors[5] + '"/>' +
+            '<stop offset="100%" stop-color="#FFFFFF"/>' +
+          '</radialGradient>' +
+          '<radialGradient id="g3_' + u + '" cx="52%" cy="30%" r="60%" gradientUnits="objectBoundingBox">' +
+            '<stop offset="0%"   stop-color="' + colors[6] + '"/>' +
+            '<stop offset="58%"  stop-color="' + colors[7] + '"/>' +
+            '<stop offset="100%" stop-color="#FFFFFF"/>' +
+          '</radialGradient>' +
+        '</defs>'
+      );
+    }
+
+    /* Standard color palette for 3D clouds */
+    var palette = ['#C6EAF8','#E8F7FD', '#A8D9F0','#D8F0FA', '#9DD4EE','#D0ECFA', '#B2DFEF','#DDF2FB'];
+
+    function upgradeCloud(svg, u, ellipses) {
+      var defs = buildDefs(u, palette);
+      var fills = ['gb_', 'g1_', 'g2_', 'g3_', 'g3_']; // base, left, centre, right, extra-right
+      var ellipseHTML = ellipses.map(function(e, idx) {
+        var fill = 'url(#' + (fills[idx] || 'g3_') + u + ')';
+        return '<ellipse cx="' + e.cx + '" cy="' + e.cy + '" rx="' + e.rx + '" ry="' + e.ry + '" fill="' + fill + '"/>';
+      }).join('');
+      svg.innerHTML = defs + '<g filter="url(#shd_' + u + ')">' + ellipseHTML + '</g>';
+    }
+
+    function upgradeAllClouds() {
+      var svgs = document.querySelectorAll('svg[viewBox]');
+      if (!svgs.length) { setTimeout(upgradeAllClouds, 100); return; }
+
+      var cloudIndex = 0;
+
+      svgs.forEach(function (svg) {
+        var vb = svg.getAttribute('viewBox');
+        var u = 'cl3d_' + cloudIndex;
+
+        /* Skip non-cloud SVGs (sun, arrows, etc.) */
+        if (!svg.querySelector('ellipse')) return;
+
+        /* Collect ellipse coords */
+        var ellipses = Array.from(svg.querySelectorAll('ellipse')).map(function(el) {
+          return {
+            cx: el.getAttribute('cx'), cy: el.getAttribute('cy'),
+            rx: el.getAttribute('rx'), ry: el.getAttribute('ry')
+          };
+        });
+
+        upgradeCloud(svg, u, ellipses);
+        cloudIndex++;
+      });
+    }
+
+    window.addEventListener('load', function () {
+      setTimeout(upgradeAllClouds, 200);
+    });
+  })();
   </script>
 </body>
 
