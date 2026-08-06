@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="./support.js"></script>
+</head>
+
+<body>
+  <x-dc>
+    <helmet>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;display=swap"
+        rel="stylesheet">
+      <style>
+        *,
+        *::before,
+        *::after {
+          box-sizing: border-box
+        }
+
+        body {
+          margin: 0;
+          background: #55C1F0;
+          overflow-x: hidden
+        }
+
+        a,
+        a:hover {
+          color: inherit;
+          text-decoration: none
+        }
+
+        @keyframes cf1 {
+
+          0%,
+          100% {
+            transform: translateY(0)
+          }
+
+          50% {
+            transform: translateY(-14px)
+          }
+        }
+
+        @keyframes cf2 {
+
+          0%,
+          100% {
+            transform: translateY(0)
+          }
+
+          50% {
+            transform: translateY(-10px)
+          }
+        }
+
+        @keyframes cf3 {
+
+          0%,
+          100% {
+            transform: translateY(0)
+          }
+
+          50% {
+            transform: translateY(-18px)
+          }
+        }
+
+        @keyframes cf4 {
+
+          0%,
+          100% {
+            transform: translateY(0)
+          }
+
+          50% {
+            transform: translateY(-8px)
+          }
+        }
+
+        @keyframes sb {
+
+          0%,
+          100% {
+            transform: translateX(-50%) translateY(0)
+          }
+
+          50% {
+            transform: translateX(-50%) translateY(9px)
+          }
+        }
+
+        @keyframes sunPeek {
+
+          0%,
+          100% {
+            transform: translate(6px, -16px)
+          }
+
+          50% {
+            transform: translate(-14px, 52px)
+          }
+        }
+
+        @keyframes blink-caret {
+
+          from,
+          to {
+            border-right-color: transparent
+          }
+
+          50% {
+            border-right-color: #0A3E5E
+          }
+        }
+
+        .typewriter-cursor {
+          display: inline-block;
+          border-right: 5px solid #0A3E5E;
+          margin-left: -8px;
+          vertical-align: text-top;
+          height: 0.78em;
+          margin-top: 0.2em;
+          animation: blink-caret 0.65s step-end infinite;
+        }
+      </style>
+    </helmet>
+
+    <!-- ══════════════════════ HERO ══════════════════════ -->
+    <div
+      style="position:relative;min-height:100vh;background:linear-gradient(180deg,#C8EDFB 0%,#55C1F0 42%,#1B99D2 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;padding:80px 40px;">
+
+      <!-- Cloud 1 · large top-left -->
+      <div
+        style="position:absolute;top:14px;left:-4%;width:clamp(200px,30vw,380px);pointer-events:none;animation:cf1 7s ease-in-out infinite;">
+        <svg viewBox="0 0 380 180" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="cs1" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="rgba(10,70,140,0.22)"></feDropShadow>
+            </filter>
+          </defs>
+          <g filter="url(#cs1)">
+            <ellipse cx="190" cy="150" rx="165" ry="30" fill="white"></ellipse>
+            <ellipse cx="105" cy="108" rx="72" ry="66" fill="white"></ellipse>
+            <ellipse cx="192" cy="88" rx="82" ry="74" fill="white"></ellipse>
+            <ellipse cx="278" cy="108" rx="70" ry="60" fill="white"></ellipse>
+            <ellipse cx="332" cy="128" rx="46" ry="38" fill="white"></ellipse>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Sun · behind cloud 2 -->
+      <div
+        style="position:absolute;top:-10px;right:80px;width:130px;height:130px;pointer-events:none;animation:sunPeek 13s ease-in-out infinite;">
+        <svg viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="sunGlow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="6" result="blur"></feGaussianBlur>
+              <feMerge>
+                <feMergeNode in="blur"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+              </feMerge>
+            </filter>
+          </defs>
+          <g filter="url(#sunGlow)" transform="translate(65,65)">
+            <line x1="0" y1="-52" x2="0" y2="-42" stroke="#FFE066" stroke-width="3" stroke-linecap="round"
+              opacity="0.9"></line>
+            <line x1="37" y1="-37" x2="30" y2="-30" stroke="#FFE066" stroke-width="3" stroke-linecap="round"
+              opacity="0.9"></line>
+            <line x1="52" y1="0" x2="42" y2="0" stroke="#FFE066" stroke-width="3" stroke-linecap="round" opacity="0.9">
+            </line>
+            <line x1="37" y1="37" x2="30" y2="30" stroke="#FFE066" stroke-width="3" stroke-linecap="round"
+              opacity="0.9"></line>
+            <line x1="0" y1="52" x2="0" y2="42" stroke="#FFE066" stroke-width="3" stroke-linecap="round" opacity="0.9">
+            </line>
+            <line x1="-37" y1="37" x2="-30" y2="30" stroke="#FFE066" stroke-width="3" stroke-linecap="round"
+              opacity="0.9"></line>
+            <line x1="-52" y1="0" x2="-42" y2="0" stroke="#FFE066" stroke-width="3" stroke-linecap="round"
+              opacity="0.9"></line>
+            <line x1="-37" y1="-37" x2="-30" y2="-30" stroke="#FFE066" stroke-width="3" stroke-linecap="round"
+              opacity="0.9"></line>
+            <circle cx="0" cy="0" r="28" fill="#FFD84D"></circle>
+            <circle cx="0" cy="0" r="28" fill="url(#sunShine)" opacity="0.4"></circle>
+          </g>
+          <defs>
+            <radialGradient id="sunShine" cx="40%" cy="35%">
+              <stop offset="0%" stop-color="white"></stop>
+              <stop offset="100%" stop-color="transparent"></stop>
+            </radialGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <!-- Cloud 2 · medium top-right -->
+      <div
+        style="position:absolute;top:6px;right:-2%;width:clamp(160px,24vw,290px);pointer-events:none;animation:cf2 9s ease-in-out infinite 1.5s;">
+        <svg viewBox="0 0 290 150" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="cs2" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="rgba(10,70,140,0.18)"></feDropShadow>
+            </filter>
+          </defs>
+          <g filter="url(#cs2)">
+            <ellipse cx="145" cy="124" rx="128" ry="24" fill="white"></ellipse>
+            <ellipse cx="84" cy="96" rx="56" ry="52" fill="white"></ellipse>
+            <ellipse cx="147" cy="76" rx="66" ry="60" fill="white"></ellipse>
+            <ellipse cx="212" cy="94" rx="56" ry="48" fill="white"></ellipse>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Cloud 3 · small mid-left -->
+      <div
+        style="position:absolute;top:52%;left:2%;width:clamp(120px,18vw,210px);pointer-events:none;animation:cf3 6s ease-in-out infinite 0.8s;">
+        <svg viewBox="0 0 210 115" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="cs3" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="rgba(10,70,140,0.16)"></feDropShadow>
+            </filter>
+          </defs>
+          <g filter="url(#cs3)">
+            <ellipse cx="105" cy="92" rx="92" ry="20" fill="white"></ellipse>
+            <ellipse cx="62" cy="70" rx="44" ry="40" fill="white"></ellipse>
+            <ellipse cx="107" cy="56" rx="50" ry="46" fill="white"></ellipse>
+            <ellipse cx="154" cy="70" rx="42" ry="36" fill="white"></ellipse>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Cloud 4 · tiny bottom-right -->
+      <div
+        style="position:absolute;bottom:13%;right:7%;width:clamp(100px,14vw,175px);pointer-events:none;animation:cf4 8s ease-in-out infinite 3s;">
+        <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="cs4" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="rgba(10,70,140,0.15)"></feDropShadow>
+            </filter>
+          </defs>
+          <g filter="url(#cs4)">
+            <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+            <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+            <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+            <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Cloud 5 · small top-middle/left -->
+      <div
+        style="position:absolute;top:25%;left:26%;width:clamp(80px,12vw,140px);pointer-events:none;animation:cf2 10s ease-in-out infinite 2s;opacity:0.9;">
+        <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="cs5" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="rgba(10,70,140,0.13)"></feDropShadow>
+            </filter>
+          </defs>
+          <g filter="url(#cs5)">
+            <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+            <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+            <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+            <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Cloud 6 · tiny mid-right -->
+      <div
+        style="position:absolute;top:38%;right:26%;width:clamp(70px,10vw,120px);pointer-events:none;animation:cf4 11s ease-in-out infinite 0.5s;opacity:0.85;">
+        <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="cs6" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="5" stdDeviation="3.5" flood-color="rgba(10,70,140,0.12)"></feDropShadow>
+            </filter>
+          </defs>
+          <g filter="url(#cs6)">
+            <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+            <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+            <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+            <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Cloud 7 · very tiny bottom-left -->
+      <div
+        style="position:absolute;bottom:25%;left:15%;width:clamp(60px,8vw,100px);pointer-events:none;animation:cf1 9s ease-in-out infinite 4s;opacity:0.88;">
+        <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="cs7" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="rgba(10,70,140,0.11)"></feDropShadow>
+            </filter>
+          </defs>
+          <g filter="url(#cs7)">
+            <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+            <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+            <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+            <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Name + tagline -->
+      <div style="position:relative;z-index:2;text-align:center;max-width:880px;width:100%;">
+        <h1
+          style="font-family: 'Bebas Neue',sans-serif; font-size: clamp(72px,13vw,158px); color: #0A3E5E; margin: 0; letter-spacing: 6px; line-height: 0.95; text-shadow: 0px 3px 24px #D1D1D159">
+          VISHAVRA</h1>
+        <p
+          style="font-family: 'DM Sans',sans-serif; font-size: clamp(11px,1.3vw,15px); color: rgba(10,62,94,0.82); margin: 18px 0 72px; letter-spacing: 3px; text-transform: uppercase; font-weight: 600">
+          Product Designer · UX Researcher &amp; Strategist</p>
+        <p
+          style="font-family: 'DM Sans',sans-serif; font-size: 17px; color: rgba(10,62,94,0.7); font-style: italic; margin: 0; font-weight: 600; letter-spacing: 1px">
+          i think in</p>
+        <h2
+          style="font-family: 'Bebas Neue',sans-serif; font-size: clamp(54px,9vw,116px); color: #0A3E5E; margin: 0; letter-spacing: 12px; line-height: 1.05; text-shadow: 0 2px 14px rgba(255,255,255,0.22)">
+          <span id="typewriter-word"></span><span class="typewriter-cursor"></span>
+        </h2>
+      </div>
+
+      <!-- Cloud 8 · tiny center-left under the name block -->
+      <div
+        style="position:absolute;top:72%;left:35%;width:clamp(80px,12vw,130px);pointer-events:none;animation:cf3 8s ease-in-out infinite 1s;opacity:0.9;z-index:1;">
+        <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="cs8" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="rgba(10,70,140,0.11)"></feDropShadow>
+            </filter>
+          </defs>
+          <g filter="url(#cs8)">
+            <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+            <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+            <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+            <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Cloud 9 · tiny center-right under the name block -->
+      <div
+        style="position:absolute;top:52%;right:43%;width:clamp(70px,10vw,110px);pointer-events:none;animation:cf4 9s ease-in-out infinite 3s;opacity:0.85;z-index:1;">
+        <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="cs9" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="rgba(10,70,140,0.11)"></feDropShadow>
+            </filter>
+          </defs>
+          <g filter="url(#cs9)">
+            <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+            <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+            <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+            <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Scroll indicator -->
+      <sc-if value="{{ showScroll }}" hint-placeholder-val="{{ true }}">
+        <div
+          style="position:absolute;bottom:36px;left:50%;animation:sb 2.2s ease-in-out infinite;display:flex;flex-direction:column;align-items:center;gap:5px;">
+          <span
+            style="font-family:'DM Sans',sans-serif;font-size:10px;color:rgba(10,62,94,0.58);letter-spacing:2.5px;text-transform:uppercase;">scroll</span>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6.5L9 12L14 6.5" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round"></path>
+          </svg>
+        </div>
+      </sc-if>
+    </div>
+
+    <!-- ══════════════════════ CONTENT ══════════════════════ -->
+    <div
+      style="background:linear-gradient(180deg,#1B99D2 0%,#2FAEE0 30%,#55C1F0 70%,#C8EDFB 100%); position:relative; overflow:hidden;">
+
+      <!-- Distributed background clouds -->
+      <div style="position:absolute;inset:0;pointer-events:none;z-index:1;">
+        <!-- Cloud C1 · top left -->
+        <div
+          style="position:absolute;top:4%;left:2%;width:clamp(150px,20vw,260px);animation:cf1 10s ease-in-out infinite;opacity:0.4;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c1" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="rgba(10,70,140,0.12)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c1)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C2 · upper mid-right -->
+        <div
+          style="position:absolute;top:18%;right:3%;width:clamp(170px,22vw,290px);animation:cf2 12s ease-in-out infinite 1s;opacity:0.45;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c2" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="rgba(10,70,140,0.12)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c2)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C3 · mid left -->
+        <div
+          style="position:absolute;top:32%;left:4%;width:clamp(140px,18vw,220px);animation:cf3 11s ease-in-out infinite 2s;opacity:0.42;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c3" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="rgba(10,70,140,0.12)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c3)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C4 · center right -->
+        <div
+          style="position:absolute;top:48%;right:4%;width:clamp(160px,22vw,270px);animation:cf4 14s ease-in-out infinite 3s;opacity:0.46;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c4" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="rgba(10,70,140,0.12)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c4)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C5 · lower left -->
+        <div
+          style="position:absolute;top:65%;left:2%;width:clamp(180px,24vw,300px);animation:cf1 13s ease-in-out infinite 1.5s;opacity:0.43;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c5" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="rgba(10,70,140,0.12)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c5)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C6 · lower right -->
+        <div
+          style="position:absolute;top:78%;right:3%;width:clamp(130px,16vw,200px);animation:cf2 11s ease-in-out infinite 4s;opacity:0.45;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c6" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="rgba(10,70,140,0.12)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c6)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C7 · bottom left -->
+        <div
+          style="position:absolute;top:92%;left:4%;width:clamp(150px,20vw,240px);animation:cf3 12s ease-in-out infinite 0.5s;opacity:0.41;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c7" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="rgba(10,70,140,0.12)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c7)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C8 · tiny top-mid-left -->
+        <div
+          style="position:absolute;top:10%;left:30%;width:clamp(80px,10vw,130px);animation:cf4 9s ease-in-out infinite 0.5s;opacity:0.35;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c8" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="rgba(10,70,140,0.1)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c8)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C9 · tiny mid-right -->
+        <div
+          style="position:absolute;top:28%;right:28%;width:clamp(70px,9vw,110px);animation:cf1 10s ease-in-out infinite 2s;opacity:0.38;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c9" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="rgba(10,70,140,0.1)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c9)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C10 · small center-left -->
+        <div
+          style="position:absolute;top:42%;left:25%;width:clamp(90px,11vw,140px);animation:cf2 8s ease-in-out infinite 3.5s;opacity:0.35;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c10" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="rgba(10,70,140,0.1)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c10)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C11 · tiny center-right -->
+        <div
+          style="position:absolute;top:58%;right:30%;width:clamp(75px,9.5vw,120px);animation:cf3 11s ease-in-out infinite 1.2s;opacity:0.4;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c11" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="rgba(10,70,140,0.1)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c11)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C12 · very small lower center-left -->
+        <div
+          style="position:absolute;top:72%;left:28%;width:clamp(85px,10.5vw,135px);animation:cf4 12s ease-in-out infinite 2.5s;opacity:0.36;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c12" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="rgba(10,70,140,0.1)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c12)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <!-- Cloud C13 · tiny lower center-right -->
+        <div
+          style="position:absolute;top:86%;right:25%;width:clamp(70px,9vw,110px);animation:cf1 9s ease-in-out infinite 1.8s;opacity:0.37;">
+          <svg viewBox="0 0 175 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="cs_c13" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="rgba(10,70,140,0.1)"></feDropShadow>
+              </filter>
+            </defs>
+            <g filter="url(#cs_c13)">
+              <ellipse cx="87" cy="82" rx="78" ry="17" fill="white"></ellipse>
+              <ellipse cx="52" cy="64" rx="37" ry="34" fill="white"></ellipse>
+              <ellipse cx="89" cy="52" rx="42" ry="38" fill="white"></ellipse>
+              <ellipse cx="130" cy="64" rx="36" ry="30" fill="white"></ellipse>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div style="max-width: 980px; margin: 0 auto; padding: 64px 48px 140px; position: relative; z-index: 2;">
+
+        <h3
+          style="font-family:'Bebas Neue',sans-serif;font-size:clamp(38px,6vw,56px);color:#0A3E5E;margin:0 0 48px;letter-spacing:6px;text-align:center;line-height:1;text-shadow:0px 2px 10px rgba(255,255,255,0.2);">
+          MARGDARSHAK</h3>
+
+        <!-- VIDEO -->
+        <div style="margin-bottom:112px;">
+          <div
+            style="background:#080c14;border-radius:16px;aspect-ratio:16/9;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;">
+            <div
+              style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.022) 1px,transparent 1px);background-size:44px 44px;">
+            </div>
+            <div style="position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:20px;">
+              <div
+                style="width:82px;height:82px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center;">
+                <div
+                  style="width:0;height:0;border-top:18px solid transparent;border-bottom:18px solid transparent;border-left:30px solid rgba(255,255,255,0.85);margin-left:6px;">
+                </div>
+              </div>
+              <span
+                style="font-family:'DM Sans',sans-serif;font-size:11px;color:rgba(255,255,255,0.28);letter-spacing:2.5px;text-transform:uppercase;">Video
+                reel · drop file here</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROBLEM → REFINED → CORE BRANCHES → SOLUTION -->
+        <div style="position:relative;height:780px;margin-bottom:56px;">
+
+          <!-- Block 1 · Problem statement, top-left -->
+          <div style="position:absolute;left:0;top:0;width:340px;">
+            <h3
+              style="font-family:'Bebas Neue',sans-serif;font-size:40px;color:#0A3E5E;margin:0 0 10px;letter-spacing:1px;">
+              Problem statement</h3>
+            <p
+              style="font-family:'DM Sans',sans-serif;font-size:14px;color:rgba(10,62,94,0.72);margin:0;line-height:1.8;font-style:italic;">
+              How might we reduce constant cognitive overload for low-income families who must make dozens of
+              high-stakes daily decisions with limited information and mental bandwidth?</p>
+          </div>
+
+          <!-- Block 2 · Refined statement, center -->
+          <div style="position:absolute;left:440px;top:180px;width:380px;">
+            <h3
+              style="font-family:'Bebas Neue',sans-serif;font-size:40px;color:#0A3E5E;margin:0 0 10px;letter-spacing:1px;">
+              Refined statement</h3>
+            <p
+              style="font-family:'DM Sans',sans-serif;font-size:14px;color:rgba(10,62,94,0.72);margin:0;line-height:1.8;font-style:italic;">
+              How might we help low-income families navigate welfare schemes easily so that awareness turns into action
+              and more people receive the support they are entitled to?</p>
+          </div>
+
+          <!-- Arrow 1: problem → refined (arc + self-crossing loop + long tail) -->
+          <svg
+            style="position: absolute; left: 290px; top: 0px; width: 450px; height: 250px; pointer-events: none; overflow: visible"
+            viewBox="0 0 450 250" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="ah1" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+                <path d="M 0 0 L 9 4.5 L 0 9" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round"></path>
+              </marker>
+            </defs>
+            <path d="M 19 66 C 136 6, 347.5 14, 406 68 C 455.5 114, 298 118, 338.5 76 C 388 44, 424 126, 271 170"
+              stroke="rgba(255,255,255,0.78)" stroke-width="1.7" fill="none" stroke-linecap="round"
+              stroke-linejoin="round" marker-end="url(#ah1)"></path>
+          </svg>
+
+          <!-- Arrow 2a: refined → core emotion (left) -->
+          <svg
+            style="position: absolute; left: 325px; top: 325px; width: 86px; height: 91px; pointer-events: none; overflow: visible"
+            viewBox="0 0 150 130" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="ah2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+                <path d="M 0 0 L 9 4.5 L 0 9" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round"></path>
+              </marker>
+            </defs>
+            <path d="M 132 5 C 120 54, 74 90, 22 120" stroke="rgba(255,255,255,0.78)" stroke-width="1.7" fill="none"
+              stroke-linecap="round" marker-end="url(#ah2)"></path>
+          </svg>
+
+          <!-- Arrow 2b: refined → core need (right) -->
+          <svg
+            style="position: absolute; left: 730px; top: 320px; width: 95px; height: 106px; pointer-events: none; overflow: visible"
+            viewBox="0 0 150 130" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="ah3" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+                <path d="M 0 0 L 9 4.5 L 0 9" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round"></path>
+              </marker>
+            </defs>
+            <path d="M 18 5 C 30 54, 76 90, 128 120" stroke="rgba(255,255,255,0.78)" stroke-width="1.7" fill="none"
+              stroke-linecap="round" marker-end="url(#ah3)"></path>
+          </svg>
+
+          <!-- Core labels -->
+          <div
+            style="position:absolute;left:280px;top:420px;font-family:'DM Sans',sans-serif;font-size:13px;color:rgba(10,62,94,0.75);font-style:italic;">
+            <strong style="font-style:normal;">core emotion</strong>: FEAR
+          </div>
+          <div
+            style="position:absolute;left:750px;top:420px;font-family:'DM Sans',sans-serif;font-size:13px;color:rgba(10,62,94,0.75);font-style:italic;">
+            <strong style="font-style:normal;">core need</strong>: GUIDANCE
+          </div>
+
+          <!-- Arrows: core emotion + core need merge → implemented solution -->
+          <svg
+            style="position:absolute;left:339px;top:445px;width:440px;height:300px;pointer-events:none;overflow:visible;"
+            viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="ahm" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+                <path d="M 0 0 L 9 4.5 L 0 9" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round"></path>
+              </marker>
+            </defs>
+            <path d="M 2 8 C 12 76, 86 122, 178 140" stroke="rgba(255,255,255,0.78)" stroke-width="1.7" fill="none"
+              stroke-linecap="round"></path>
+            <path d="M 438 2 C 398 70, 278 128, 178 140" stroke="rgba(255,255,255,0.78)" stroke-width="1.7" fill="none"
+              stroke-linecap="round"></path>
+            <path d="M 178 140 C 180 192, 170 242, 158 288" stroke="rgba(255,255,255,0.78)" stroke-width="1.7"
+              fill="none" stroke-linecap="round" marker-end="url(#ahm)"></path>
+          </svg>
+        </div>
+
+        <!-- IMPLEMENTED SOLUTION -->
+        <div style="margin-bottom:56px;">
+          <h3
+            style="font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,5vw,66px);color:#0A3E5E;margin:0 0 8px;letter-spacing:1px;">
+            Implemented solution</h3>
+          <p
+            style="font-family:'DM Sans',sans-serif;font-size:11px;color:rgba(10,62,94,0.6);text-transform:uppercase;letter-spacing:2.5px;margin:0 0 24px;font-weight:500;">
+            what we gave as solution:</p>
+          <ul
+            style="font-family:'DM Sans',sans-serif;font-size:14px;color:rgba(10,62,94,0.72);line-height:2.3;margin:0;padding-left:20px;">
+            <li style="font-style:italic;">We design a guidance system in three tier</li>
+            <li style="font-style:italic;">All schemes in one platform and recommended</li>
+            <li style="font-style:italic;">Schemes for:
+              <ol style="margin:5px 0 0;padding-left:20px;list-style-type:decimal;">
+                <li style="font-style:italic;">People who don't need help in navigation</li>
+                <li style="font-style:italic;">People who need help - book guide</li>
+                <li style="font-style:italic;">People who don't have phone - meet the guide</li>
+              </ol>
+            </li>
+          </ul>
+        </div>
+
+        <!-- THREE SCREENSHOTS -->
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:112px;align-items:start;">
+          <div
+            style="background:rgba(255,255,255,0.15);border-radius:10px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,0.2);">
+            <img src="./uploads/all%20Schemes.jpg" style="width:100%;height:auto;display:block;" alt="All Schemes" />
+          </div>
+          <div
+            style="background:rgba(255,255,255,0.15);border-radius:10px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,0.2);">
+            <img src="./uploads/Guides.jpg" style="width:100%;height:auto;display:block;" alt="Guides" />
+          </div>
+          <div
+            style="background:rgba(255,255,255,0.15);border-radius:10px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,0.2);">
+            <img src="./uploads/guide_1.png" style="width:100%;height:auto;display:block;" alt="Guide 1" />
+          </div>
+        </div>
+
+        <!-- ADDITIONAL INFO -->
+        <div>
+          <h3
+            style="font-family:'Bebas Neue',sans-serif;font-size:clamp(34px,4vw,50px);color:#0A3E5E;margin:0 0 24px;letter-spacing:1px;">
+            Additional info</h3>
+          <ul
+            style="font-family:'DM Sans',sans-serif;font-size:14px;color:rgba(10,62,94,0.72);line-height:2.3;margin:0;padding-left:20px;">
+            <li style="font-style:italic;">Business Layer: B2G model</li>
+            <li style="font-style:italic;">We build for the hardest user</li>
+          </ul>
+        </div>
+
+        <!-- Divider -->
+        <hr style="border: 0; border-top: 1px dashed rgba(10,62,94,0.25); margin: 96px 0;" />
+
+        <h3
+          style="font-family:'Bebas Neue',sans-serif;font-size:clamp(38px,6vw,56px);color:#0A3E5E;margin:0 0 48px;letter-spacing:6px;text-align:center;line-height:1;text-shadow:0px 2px 10px rgba(255,255,255,0.2);">
+          MURMUR</h3>
+
+        <!-- VIDEO -->
+        <div style="margin-bottom:112px;">
+          <div
+            style="background:#080c14;border-radius:16px;aspect-ratio:16/9;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;">
+            <div
+              style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.022) 1px,transparent 1px);background-size:44px 44px;">
+            </div>
+            <div style="position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:20px;">
+              <div
+                style="width:82px;height:82px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center;">
+                <div
+                  style="width:0;height:0;border-top:18px solid transparent;border-bottom:18px solid transparent;border-left:30px solid rgba(255,255,255,0.85);margin-left:6px;">
+                </div>
+              </div>
+              <span
+                style="font-family:'DM Sans',sans-serif;font-size:11px;color:rgba(255,255,255,0.28);letter-spacing:2.5px;text-transform:uppercase;">Video
+                reel · drop file here</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROBLEM → REFINED → CORE BRANCHES → SOLUTION -->
+        <div style="position:relative;height:780px;margin-bottom:56px;">
+
+          <!-- Block 1 · Problem statement, top-left -->
+          <div style="position:absolute;left:0;top:0;width:340px;">
+            <h3
+              style="font-family:'Bebas Neue',sans-serif;font-size:40px;color:#0A3E5E;margin:0 0 10px;letter-spacing:1px;">
+              Problem statement</h3>
+            <p
+              style="font-family:'DM Sans',sans-serif;font-size:14px;color:rgba(10,62,94,0.72);margin:0;line-height:1.8;font-style:italic;">
+              Postpartum mothers experience emotional, physical, and caregiving overload because families and support
+              systems often define care as financial provision and basic assistance, while mothers require active
+              participation, emotional support, recovery care, and shared responsibility. This mismatch creates
+              isolation, guilt, and unmet support needs during postpartum recovery.</p>
+          </div>
+
+          <!-- Block 2 · Refined statement, center -->
+          <div style="position:absolute;left:440px;top:180px;width:380px;">
+            <h3
+              style="font-family:'Bebas Neue',sans-serif;font-size:40px;color:#0A3E5E;margin:0 0 10px;letter-spacing:1px;">
+              Refined statement</h3>
+            <p
+              style="font-family:'DM Sans',sans-serif;font-size:14px;color:rgba(10,62,94,0.72);margin:0;line-height:1.8;font-style:italic;">
+              How do we keep partners informed and involved during pregnancy — without adding any burden on the mother?
+            </p>
+          </div>
+
+          <!-- Arrow 1: problem → refined (arc + self-crossing loop + long tail) -->
+          <svg
+            style="position: absolute; left: 290px; top: 0px; width: 450px; height: 250px; pointer-events: none; overflow: visible"
+            viewBox="0 0 450 250" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="ah1_v2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+                <path d="M 0 0 L 9 4.5 L 0 9" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round"></path>
+              </marker>
+            </defs>
+            <path d="M 19 66 C 136 6, 347.5 14, 406 68 C 455.5 114, 298 118, 338.5 76 C 388 44, 424 126, 271 170"
+              stroke="rgba(255,255,255,0.78)" stroke-width="1.7" fill="none" stroke-linecap="round"
+              stroke-linejoin="round" marker-end="url(#ah1_v2)"></path>
+          </svg>
+
+          <!-- Arrow 2a: refined → core emotion (left) -->
+          <svg
+            style="position: absolute; left: 325px; top: 325px; width: 86px; height: 91px; pointer-events: none; overflow: visible"
+            viewBox="0 0 150 130" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="ah2_v2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+                <path d="M 0 0 L 9 4.5 L 0 9" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round"></path>
+              </marker>
+            </defs>
+            <path d="M 132 5 C 120 54, 74 90, 22 120" stroke="rgba(255,255,255,0.78)" stroke-width="1.7" fill="none"
+              stroke-linecap="round" marker-end="url(#ah2_v2)"></path>
+          </svg>
+
+          <!-- Arrow 2b: refined → core need (right) -->
+          <svg
+            style="position: absolute; left: 730px; top: 320px; width: 95px; height: 106px; pointer-events: none; overflow: visible"
+            viewBox="0 0 150 130" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="ah3_v2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+                <path d="M 0 0 L 9 4.5 L 0 9" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round"></path>
+              </marker>
+            </defs>
+            <path d="M 18 5 C 30 54, 76 90, 128 120" stroke="rgba(255,255,255,0.78)" stroke-width="1.7" fill="none"
+              stroke-linecap="round" marker-end="url(#ah3_v2)"></path>
+          </svg>
+
+          <!-- Core labels -->
+          <div
+            style="position:absolute;left:270px;top:420px;font-family:'DM Sans',sans-serif;font-size:13px;color:rgba(10,62,94,0.75);font-style:italic;">
+            <strong style="font-style:normal;">core emotion</strong>: ISOLATION
+          </div>
+          <div
+            style="position:absolute;left:750px;top:420px;font-family:'DM Sans',sans-serif;font-size:13px;color:rgba(10,62,94,0.75);font-style:italic;">
+            <strong style="font-style:normal;">core need</strong>: PRESENCE
+          </div>
+
+          <!-- Arrows: core emotion + core need merge → implemented solution -->
+          <svg
+            style="position:absolute;left:339px;top:445px;width:440px;height:300px;pointer-events:none;overflow:visible;"
+            viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="ahm_v2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+                <path d="M 0 0 L 9 4.5 L 0 9" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round"></path>
+              </marker>
+            </defs>
+            <path d="M 2 8 C 12 76, 86 122, 178 140" stroke="rgba(255,255,255,0.78)" stroke-width="1.7" fill="none"
+              stroke-linecap="round"></path>
+            <path d="M 438 2 C 398 70, 278 128, 178 140" stroke="rgba(255,255,255,0.78)" stroke-width="1.7" fill="none"
+              stroke-linecap="round"></path>
+            <path d="M 178 140 C 180 192, 170 242, 158 288" stroke="rgba(255,255,255,0.78)" stroke-width="1.7"
+              fill="none" stroke-linecap="round" marker-end="url(#ahm_v2)"></path>
+          </svg>
+        </div>
+
+        <!-- IMPLEMENTED SOLUTION -->
+        <div style="margin-bottom:56px;">
+          <h3
+            style="font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,5vw,66px);color:#0A3E5E;margin:0 0 8px;letter-spacing:1px;">
+            Implemented solution</h3>
+          <p
+            style="font-family:'DM Sans',sans-serif;font-size:11px;color:rgba(10,62,94,0.6);text-transform:uppercase;letter-spacing:2.5px;margin:0 0 24px;font-weight:500;">
+            what we gave as solution:</p>
+          <ul
+            style="font-family:'DM Sans',sans-serif;font-size:14px;color:rgba(10,62,94,0.72);line-height:2.3;margin:0;padding-left:20px;">
+            <li style="font-style:italic;">Two soft silicone figures that breathe, glow and vibrate when the other picks
+              it up.</li>
+            <li style="font-style:italic;">A growing magnetic belly he clicks on each month, with a QR code that tells
+              him what she is going through that month.</li>
+            <li style="font-style:italic;">A short content library for him and for her, pushed to them, never waiting to
+              be opened.</li>
+          </ul>
+        </div>
+
+        <!-- THREE SCREENSHOTS -->
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:112px;align-items:start;">
+          <div
+            style="aspect-ratio:1/1;max-width:400px;width:100%;background:rgba(255,255,255,0.15);border-radius:10px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,0.2);margin:0 auto;">
+            <img src="./uploads/pvm%20glow%20red.png" style="width:100%;height:100%;object-fit:cover;"
+              alt="PVM Glow Red" />
+          </div>
+          <div
+            style="aspect-ratio:1/1;max-width:400px;width:100%;background:rgba(255,255,255,0.15);border-radius:10px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,0.2);margin:0 auto;">
+            <img src="./uploads/pvw%20glow%20red.png" style="width:100%;height:100%;object-fit:cover;"
+              alt="PVW Glow Red" />
+          </div>
+          <div
+            style="max-width:400px;width:100%;background:rgba(255,255,255,0.15);border-radius:10px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,0.2);margin:0 auto;">
+            <img src="./uploads/belly.png" style="width:100%;height:auto;display:block;" alt="Belly" />
+          </div>
+        </div>
+
+        <!-- ADDITIONAL INFO -->
+        <div>
+          <h3
+            style="font-family:'Bebas Neue',sans-serif;font-size:clamp(34px,4vw,50px);color:#0A3E5E;margin:0 0 24px;letter-spacing:1px;">
+            Additional info</h3>
+          <ul
+            style="font-family:'DM Sans',sans-serif;font-size:14px;color:rgba(10,62,94,0.72);line-height:2.3;margin:0;padding-left:20px;">
+            <li style="font-style:italic;">Business Layer: B2C</li>
+            <li style="font-style:italic;">The dolls can be customised</li>
+            <li style="font-style:italic;">We build for exhausted mothers</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </x-dc>
+  <script type="text/x-dc" data-dc-script data-props="{
+  &quot;scrollIndicator&quot;: {&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Hero&quot;}
+}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      showScroll: this.props.scrollIndicator ?? true,
+    };
+  }
+}
+</script>
+  <script>
+    (function () {
+      var word = 'SYSTEMS';
+      var charIndex = 0;
+      var deleting = false;
+      var started = false;
+
+      function getEl() {
+        return document.getElementById('typewriter-word');
+      }
+
+      function tick() {
+        var el = getEl(); // always re-query in case DOM was replaced
+        if (!el) {
+          setTimeout(tick, 100); // retry until element exists
+          return;
+        }
+
+        if (!deleting) {
+          charIndex++;
+          el.textContent = word.slice(0, charIndex);
+          if (charIndex === word.length) {
+            deleting = true;
+            setTimeout(tick, 1600); // pause at full word
+          } else {
+            setTimeout(tick, 115);
+          }
+        } else {
+          charIndex--;
+          el.textContent = word.slice(0, charIndex);
+          if (charIndex === 0) {
+            deleting = false;
+            setTimeout(tick, 700); // pause before retyping
+          } else {
+            setTimeout(tick, 65);
+          }
+        }
+      }
+
+      // Wait for full page to be ready before starting
+      window.addEventListener('load', function () {
+        setTimeout(tick, 300);
+      });
+    })();
+  </script>
+</body>
+
+</html>
