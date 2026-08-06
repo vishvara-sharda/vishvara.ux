@@ -1077,6 +1077,11 @@ class Component extends DCLogic {
         /* Skip non-cloud SVGs (sun, arrows, etc.) */
         if (!svg.querySelector('ellipse')) return;
 
+        /* Force parent container to full opacity */
+        if (svg.parentNode) {
+          svg.parentNode.style.opacity = '1';
+        }
+
         /* Collect ellipse coords */
         var ellipses = Array.from(svg.querySelectorAll('ellipse')).map(function(el) {
           return {
